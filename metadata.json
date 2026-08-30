@@ -1,0 +1,6 @@
+{
+  "name": "NovaMart E-Commerce Store",
+  "description": "Full-stack E-Commerce platform with product catalog, cart, checkout, role-based access (Admin/User), backend APIs, and real-time order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
